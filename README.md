@@ -10,11 +10,11 @@
 
 | قائمة السور | قراءة سورة | مواقيت الصلاة |
 |---|---|---|
-| ![قائمة السور](screenshots/01-quran-surah-list.webp) | ![قراءة سورة](screenshots/02-surah-reading.webp) | ![مواقيت الصلاة](screenshots/03-prayer-times.webp) |
+| ![قائمة السور](https://protoflio-khaki.vercel.app/uploads/images/1788301548809-ozklyd.webp) | ![قراءة سورة](https://protoflio-khaki.vercel.app/uploads/images/1788301549584-ix3j7v.webp) | ![مواقيت الصلاة](https://protoflio-khaki.vercel.app/uploads/images/1788301550109-tvx8yn.webp) |
 
 | القبلة | الأذكار | تقدم الختمة | رحلات التعافي |
 |---|---|---|---|
-| ![القبلة](screenshots/04-qibla.webp) | ![الأذكار](screenshots/05-adhkar.webp) | ![الختمة](screenshots/06-khatma-progress.webp) | ![رحلات التعافي](screenshots/07-journeys.webp) |
+| ![القبلة](https://protoflio-khaki.vercel.app/uploads/images/1788301549059-nowydd.webp) | ![الأذكار](https://protoflio-khaki.vercel.app/uploads/images/1788301549318-4h7d1i.webp) | ![الختمة](https://protoflio-khaki.vercel.app/uploads/images/1788301550392-3dnmll.webp) | ![رحلات التعافي](https://protoflio-khaki.vercel.app/uploads/images/1788302843555-drop5w.webp) |
 
 ## المميزات
 
